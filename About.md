@@ -1,1 +1,0 @@
-This project aims to create visual as well as written guidelines for inclusive and accessible websites and digital services. We hope the structure and systems documented in this project would be helpful to provide consistent and user friendly experience to the end user.
